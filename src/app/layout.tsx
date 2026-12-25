@@ -13,8 +13,13 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://naufalbaihaqiz.vercel.app"),
   title: "Modern Web Portfolio",
   description: "Web Developer and Data Engineer Portfolio",
+  openGraph: {
+    siteName: "Naufal Baihaqi",
+    type: "website",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
