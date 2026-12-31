@@ -6,6 +6,7 @@ import { ArrowRight } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import Hero from "@/components/Hero";
+import AboutBento from "@/components/AboutBento";
 import ProjectCard from "@/components/ProjectCard";
 import { projects } from "@/data/projects";
 
@@ -37,22 +38,7 @@ export default function Home() {
         <Hero />
 
         {/* ABOUT ME SECTION */}
-        <section className="py-20 bg-accent/5 relative z-20">
-          <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-            <motion.div
-              initial={{ opacity: 0, y: 50 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5 }}
-              viewport={{ once: true, margin: "-100px" }}
-              className="mx-auto max-w-3xl text-center space-y-6"
-            >
-              <h2 className="text-3xl font-bold tracking-tight">About Me</h2>
-              <p className="text-lg text-foreground/70 leading-relaxed text-left sm:text-justify">
-                I am a student from Andalas University, majoring Infomation System. I am a person who is very interested in Technology and information especially about App Devoloper and Data. I have good communication skills. always want to expand experiences and knowledge. I was also active in organizations and various committee activities during college. I am looking for a meaningful role to begin career and to make a positive impact on the company.
-              </p>
-            </motion.div>
-          </div>
-        </section>
+        <AboutBento />
 
         {/* EXPERIENCE SECTION */}
         <section className="py-20 bg-background relative z-20">
