@@ -2,6 +2,33 @@ import { Project } from "@/types";
 
 export const projects: Project[] = [
   {
+    id: "5",
+    title: "CampuShift — Campus Secondhand Exchange",
+    slug: "campusshift",
+    description:
+      "Aplikasi mobile Android (Flutter) untuk jual, barter, dan hibah barang bekas perlengkapan kuliah antar mahasiswa dengan titik temu aman & serah terima QR.",
+    thumbnail: "/images/project/campusshift/thumbnail.webp",
+    gallery: [
+      "/images/project/campusshift/thumbnail.webp",
+      "/images/project/campusshift/alur-inti.webp",
+      "/images/project/campusshift/flow-1-listing.webp",
+      "/images/project/campusshift/flow-5-serah-terima.webp",
+    ],
+    tags: ["Flutter", "Dart", "MVVM", "Node.js", "Firebase FCM"],
+    category: "Mobile Development",
+    date: "Desember 2026",
+    background:
+      "Mahasiswa sering mencari atau melepas barang bekas perlengkapan kuliah lewat grup chat tanpa kepastian kondisi fisik barang, lokasi COD yang aman, maupun bukti serah terima. CampuShift menyatukan alur Jual, Barter (dengan opsi cash top-up), dan Hibah dalam satu aplikasi khusus mahasiswa Universitas Andalas.",
+    challenges:
+      "Merancang arsitektur MVVM yang modular untuk dikerjakan secara paralel oleh tim lintas modul (Listing, Safe-Meet Point GPS, Barter dual-confirmation, QR Handover, dan Hibah), sambil menjaga validasi foto riil kamera, sinkronisasi status barang secara real-time, serta notifikasi push FCM lintas kondisi aplikasi.",
+    solution:
+      "Mengembangkan aplikasi Android dengan Flutter (Material 3) dan state management Provider terhubung ke REST API Node.js/Express berautentikasi JWT. Sebagai penanggung jawab Modul 1 (Listing & Kondisi Fisik), saya mengimplementasikan CRUD listing Jual/Hibah dengan foto kamera riil, pelabelan kondisi, serta pencarian dan filter barang.",
+    links: {
+      github: "https://github.com/naufalbaihaqiz/CampusShift",
+      demo: "https://github.com/muhammadhabib16/CampusShift/releases/latest",
+    },
+  },
+  {
     id: "1",
     title: "Dashboard Booking Hotel",
     slug: "dashboard-booking-hotel",
