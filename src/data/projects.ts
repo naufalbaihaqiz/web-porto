@@ -2,6 +2,59 @@ import { Project } from "@/types";
 
 export const projects: Project[] = [
   {
+    id: "6",
+    title: "Deteksi Konten Ofensif NLP (Bi-GRU + FastText)",
+    slug: "deteksi-konten-ofensif-nlp",
+    description:
+      "Aplikasi web deteksi ujaran kebencian & bahasa kasar berbahasa Indonesia berbasis Deep Learning Hybrid Bi-GRU + Conv1D + FastText dengan F1-Score 89,53%.",
+    thumbnail: "/images/project/deteksi-konten-ofensif/thumbnail.webp",
+    gallery: [
+      "/images/project/deteksi-konten-ofensif/thumbnail.webp",
+      "/images/project/deteksi-konten-ofensif/uji-ofensif.webp",
+      "/images/project/deteksi-konten-ofensif/uji-sopan.webp",
+      "/images/project/deteksi-konten-ofensif/evaluasi-model.webp",
+    ],
+    tags: ["Deep Learning", "NLP", "Bi-GRU", "FastText", "Flask", "React"],
+    category: "AI & Machine Learning",
+    date: "Desember 2026",
+    background:
+      "Tingginya ujaran kebencian dan bahasa kasar di media sosial serta chat game online membutuhkan sistem moderasi otomatis berbahasa Indonesia yang akurat dan peka konteks. Proyek ini mengembangkan model klasifikasi biner (Ofensif vs Non-Ofensif) sekaligus mengintegrasikannya ke aplikasi web edukatif KOMDIGI Sahabat Tunas Digital.",
+    challenges:
+      "Dataset media sosial Indonesia penuh dengan bahasa slang, noise encoding emoji, 146 duplikat dan 6 konflik label, serta ambiguitas antara label Hate Speech dan Abusive. Selain itu, model Deep Learning awal sempat stagnan dan ukuran arsip model .keras mencapai 142,54 MB (melebihi batas 100 MB GitHub).",
+    solution:
+      "Sebagai penanggung jawab Data Preprocessing & Target Engineering, saya membangun pipeline pembersihan regex, normalisasi kamus slang (dengan pengecualian kata ganti agar konteks negasi tetap terjaga), serta penyatuan label Bitwise OR (HS | Abusive) hingga menghasilkan 13.009 data bersih. Dari 12 eksperimen model, arsitektur Hybrid Bi-GRU + Conv1D + Dual Pooling + Pre-trained FastText unggul dengan F1-Score Ofensif 89,53%, Akurasi Uji 88,24%, dan Recall 90,40%, dipangkas ukurannya menjadi 53,51 MB, dan diintegrasikan real-time melalui REST API Flask dan frontend React + Vite.",
+    links: {
+      github: "https://github.com/naufalbaihaqiz/Machine-Learning",
+    },
+  },
+  {
+    id: "5",
+    title: "CampuShift — Campus Secondhand Exchange",
+    slug: "campusshift",
+    description:
+      "Aplikasi mobile Android (Flutter) untuk jual, barter, dan hibah barang bekas perlengkapan kuliah antar mahasiswa dengan titik temu aman & serah terima QR.",
+    thumbnail: "/images/project/campusshift/thumbnail.webp",
+    gallery: [
+      "/images/project/campusshift/thumbnail.webp",
+      "/images/project/campusshift/modul-listing.webp",
+      "/images/project/campusshift/modul-transaksi.webp",
+      "/images/project/campusshift/alur-inti.webp",
+    ],
+    tags: ["Flutter", "Dart", "MVVM", "Node.js", "Firebase FCM"],
+    category: "Mobile Development",
+    date: "Desember 2026",
+    background:
+      "Mahasiswa sering mencari atau melepas barang bekas perlengkapan kuliah lewat grup chat tanpa kepastian kondisi fisik barang, lokasi COD yang aman, maupun bukti serah terima. CampuShift menyatukan alur Jual, Barter (dengan opsi cash top-up), dan Hibah dalam satu aplikasi khusus mahasiswa Universitas Andalas.",
+    challenges:
+      "Merancang arsitektur MVVM yang modular untuk dikerjakan secara paralel oleh tim lintas modul (Listing, Safe-Meet Point GPS, Barter dual-confirmation, QR Handover, dan Hibah), sambil menjaga validasi foto riil kamera, sinkronisasi status barang secara real-time, serta notifikasi push FCM lintas kondisi aplikasi.",
+    solution:
+      "Mengembangkan aplikasi Android dengan Flutter (Material 3) dan state management Provider terhubung ke REST API Node.js/Express berautentikasi JWT. Sebagai penanggung jawab Modul 1 (Listing & Kondisi Fisik), saya mengimplementasikan CRUD listing Jual/Hibah dengan foto kamera riil, pelabelan kondisi, serta pencarian dan filter barang.",
+    links: {
+      github: "https://github.com/naufalbaihaqiz/CampusShift",
+      demo: "https://github.com/muhammadhabib16/CampusShift/releases/latest",
+    },
+  },
+  {
     id: "1",
     title: "Dashboard Booking Hotel",
     slug: "dashboard-booking-hotel",

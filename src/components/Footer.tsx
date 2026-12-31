@@ -13,7 +13,7 @@ export default function Footer() {
               Naufal<span className="text-secondary">.</span>
             </span>
             <p className="mt-2 text-sm text-foreground/70 text-center sm:text-left">
-              Information System Student
+              Software Developer &amp; AI/ML Engineer
             </p>
           </div>
 
@@ -28,7 +28,7 @@ export default function Footer() {
               <Code className="h-5 w-5" />
             </a>
             <a
-              href="www.linkedin.com/in/naufalbaihaqiz"
+              href="https://www.linkedin.com/in/naufalbaihaqiz"
               target="_blank"
               rel="noreferrer"
               className="text-foreground/70 transition hover:text-primary"

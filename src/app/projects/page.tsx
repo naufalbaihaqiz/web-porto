@@ -27,7 +27,7 @@ export default function ProjectsPage() {
                 transition={{ delay: 0.1 }}
                 className="mx-auto max-w-2xl text-lg text-foreground/70"
               >
-                Kumpulan karya dan proyek yang telah saya kembangkan, dari aplikasi web hingga analisis data.
+                Kumpulan karya dan proyek yang telah saya kembangkan, dari aplikasi web &amp; mobile hingga AI dan machine learning.
               </motion.p>
             </div>
 
