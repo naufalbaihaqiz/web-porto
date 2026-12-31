@@ -12,7 +12,7 @@ import {
 } from "framer-motion";
 import { ArrowRight, Download } from "lucide-react";
 
-const TITLES = ["Web Developer", "Data Engineer", "Information System Student"];
+const TITLES = ["Software Developer", "AI/ML Engineer", "Information Systems Student"];
 const MARQUEE_TEXT = "NAUFAL • NAUFAL • NAUFAL • ";
 
 export default function Hero() {
@@ -125,7 +125,7 @@ export default function Hero() {
                 </div>
 
                 <p className="max-w-lg text-lg text-foreground/80 leading-relaxed">
-                  A passionate tech enthusiast bridging the gap between elegant web interfaces and powerful data pipelines.
+                  Building end-to-end web &amp; mobile applications powered by intelligent AI and machine learning systems.
                 </p>
               </div>
 
@@ -174,7 +174,7 @@ export default function Hero() {
 
               <Image
                 src="/images/profil/fotoku-transparan.webp"
-                alt="Naufal Baihaqi, Web Developer dan Data Engineer"
+                alt="Naufal Baihaqi, Software Developer dan AI/ML Engineer"
                 fill
                 sizes="(max-width: 1024px) 70vw, 40vw"
                 className="object-contain object-bottom drop-shadow-[0_20px_40px_rgba(37,99,235,0.25)]"

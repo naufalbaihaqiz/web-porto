@@ -3,9 +3,9 @@
 import { motion, type Variants } from "framer-motion";
 import {
   ArrowUpRight,
+  BrainCircuit,
   Briefcase,
   Code,
-  Database,
   Download,
   GraduationCap,
   Layers,
@@ -29,8 +29,8 @@ const item: Variants = {
 const card =
   "group relative overflow-hidden rounded-3xl border border-border/60 bg-background/70 p-6 shadow-sm backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:border-primary/40 hover:shadow-lg hover:shadow-primary/5";
 
-const WEB_SKILLS = ["Next.js", "React", "Node.js", "Express", "TypeScript"];
-const DATA_SKILLS = ["Python", "SQL", "Pandas", "Power BI", "ETL Pentaho"];
+const SOFTWARE_SKILLS = ["Next.js", "React", "Flutter", "Node.js", "TypeScript"];
+const AIML_SKILLS = ["Python", "TensorFlow", "Scikit-learn", "NLP", "Flask / FastAPI"];
 
 const LINKS = [
   { label: "GitHub", href: "https://github.com/naufalbaihaqiz", icon: Code, external: true },
@@ -75,13 +75,14 @@ export default function AboutBento() {
               </span>
               <h3 className="mb-4 text-2xl font-bold leading-snug sm:text-3xl">
                 Building at the intersection of{" "}
-                <span className="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">web &amp; data</span>.
+                <span className="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">software &amp; AI</span>.
               </h3>
               <p className="leading-relaxed text-foreground/75">
-                I&apos;m an Information Systems student at Andalas University with a strong interest in
-                app development and data. I enjoy turning messy problems into clean interfaces and reliable
-                data pipelines. Beyond code, I&apos;m active in organizations and committees, which sharpened my
-                communication and teamwork. I&apos;m looking for a meaningful role to start my career and make a
+                I&apos;m an Information Systems student at Andalas University focused on software
+                development and AI/ML engineering. I enjoy turning complex problems into scalable web
+                &amp; mobile applications and intelligent machine learning models. Beyond code,
+                I&apos;m active in organizations and committees, which sharpened my communication and
+                teamwork. I&apos;m looking for a meaningful role to start my career and make a
                 positive impact.
               </p>
             </div>
@@ -99,12 +100,12 @@ export default function AboutBento() {
             </div>
           </motion.div>
 
-          {/* Focus: Web */}
+          {/* Focus: Software */}
           <motion.div variants={item} className={card}>
             <Layers className="mb-3 h-6 w-6 text-primary" />
-            <h3 className="mb-3 font-bold">Web Development</h3>
+            <h3 className="mb-3 font-bold">Software Development</h3>
             <div className="flex flex-wrap gap-1.5">
-              {WEB_SKILLS.map((s) => (
+              {SOFTWARE_SKILLS.map((s) => (
                 <span key={s} className="rounded-md border border-border/60 bg-background px-2 py-0.5 text-xs text-foreground/75">
                   {s}
                 </span>
@@ -112,12 +113,12 @@ export default function AboutBento() {
             </div>
           </motion.div>
 
-          {/* Focus: Data */}
+          {/* Focus: AI & ML */}
           <motion.div variants={item} className={card}>
-            <Database className="mb-3 h-6 w-6 text-secondary" />
-            <h3 className="mb-3 font-bold">Data Engineering</h3>
+            <BrainCircuit className="mb-3 h-6 w-6 text-secondary" />
+            <h3 className="mb-3 font-bold">AI &amp; ML Engineering</h3>
             <div className="flex flex-wrap gap-1.5">
-              {DATA_SKILLS.map((s) => (
+              {AIML_SKILLS.map((s) => (
                 <span key={s} className="rounded-md border border-border/60 bg-background px-2 py-0.5 text-xs text-foreground/75">
                   {s}
                 </span>

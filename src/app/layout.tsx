@@ -14,8 +14,9 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://naufalbaihaqiz.vercel.app"),
-  title: "Modern Web Portfolio",
-  description: "Web Developer and Data Engineer Portfolio",
+  title: "Naufal Baihaqi | Software Developer & AI/ML Engineer",
+  description:
+    "Portfolio of Naufal Baihaqi — Software Developer & AI/ML Engineer building web, mobile, and intelligent machine learning applications.",
   openGraph: {
     siteName: "Naufal Baihaqi",
     type: "website",
