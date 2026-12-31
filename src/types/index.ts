@@ -6,7 +6,7 @@ export type Project = {
   thumbnail: string;
   gallery?: string[]; // Menambahkan properti gallery (opsional)
   tags: string[];
-  category: "Web Development" | "Mobile Development" | "Data Engineering" | "Other";
+  category: "Web Development" | "Mobile Development" | "AI & Machine Learning" | "Data Engineering" | "Other";
   date: string;
   background: string;
   challenges: string;
